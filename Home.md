@@ -3,10 +3,14 @@
 ( 🚧 Under Construction! 🚧 )  
 Welcome to the MOKI wiki!
 
-## Navigation
+## Navigation and UI
 
 The **Navigation Drawer** can be used to navigate to the various Selection screens.  
-Swipe from the left side of the screen (if using Left-To-Right layout direction) to open the Navigation Drawer. You can also use the icon in the upper left corner to toggle the drawer open and closed.
+Swipe from the left side of the screen (if using Left-To-Right layout direction) to open the Navigation Drawer. You can also use the icon in the upper left corner to toggle the drawer open and closed.  
+
+The **Oki Setup Drawer** is where you can find the information about your current Oki Setup. Swipe from the right side of the screen (if using Left-To-Right layout direction) to open the Oki Setup Drawer.  
+
+_Note: these drawers are only available from the main screen (Timeline)._
 
 ## Terminology
 
@@ -22,6 +26,12 @@ To use MOKI...
 5. Pick an Oki Move! (See Oki Move Select Guide)
 6. _Repeat 3 - 5 until finished._
 7. Save your Oki Setup!
+
+## KD Move Select Guide
+![KD Move Select Item](https://raw.githubusercontent.com/hunt-ian/Wiki-Resources/master/fig_KD_Move.png)  
+
+The numbers, from left to right:  
+  KDA, KDRA, KDBRA, Startup, Active, Recovery
 
 ## Oki Move Select Guide
 
