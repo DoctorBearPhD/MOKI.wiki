@@ -19,15 +19,17 @@ If the Slot is already selected, this will open the Oki Move Select screen.
 
 Long-press an Oki Slot header to clear that Slot.
 
-Press the overflow icon (three vertical dots) in the top-right to open the menu. Current options are to clear one or all slots.
+Press the overflow icon (three vertical dots) in the top-right to open the menu. Current options are to clear one or all Slots.
 
 
 ## Terminology
 
 **Oki Move** - a move to either fill time before the opponent's wake-up or to hit the opponent on wake-up.  
-**Oki Slot** - the column in which an Oki Move is displayed.
+**Oki Slot** - the column in which an Oki Move is displayed.  
 **Knockdown Move** - a move that knocks the opponent down. This will be what you base the setup around.  
-**KDA/KDRA/KDBRA** - Knockdown Advantage, Knockdown Recovery Advantage (Quick-rise), Knockdown Back Recovery Advantage
+**KDA** - Knockdown Advantage (AKA "delayed wake-up"): This is the number of frames you have to act before the opponent gets up, if the opponent chose not to use a recovery option.  
+**KDRA** - Knockdown Recovery Advantage ("quick-rise"): Same as KDA, except the opponent chose to quick-rise for their recovery option.  
+**KDBRA** - Knockdown Back Recovery Advantage ("back-roll"): Same as KDA, except the opponent chose to back-roll for their recovery option.  
 
 ## Usage
 To use MOKI...
@@ -38,6 +40,9 @@ To use MOKI...
 5. Pick an Oki Move! (See Oki Move Select Guide)
 6. _Repeat 3 - 5 until finished._
 7. Save your Oki Setup!
+
+## Specifics
+If you want to make a counterhit crouch HK setup, use the KDA number (ignore the KDRA and KDBRA numbers), since crush counter sweep forces delayed wake-up.
 
 ## KD Move Select Guide
 ![KD Move Select Item](https://raw.githubusercontent.com/hunt-ian/Wiki-Resources/master/fig_KD_Move.png)  
