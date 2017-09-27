@@ -9,8 +9,12 @@ Welcome to the MOKI wiki!
 The **Navigation Drawer** can be used to navigate to the various Selection screens.  
 Swipe from the left side of the screen (if using Left-To-Right layout direction) to open the Navigation Drawer. You can also use the icon in the upper left corner to toggle the drawer open and closed.  
 
+![Navigation Drawer](https://github.com/DoctorBearPhD/Wiki-Resources/blob/master/resized-ss_menu-with-timeline-gradient.png?raw=true)
+
 The **Oki Setup Drawer** is where you can find the information about your current Oki Setup.  
 Swipe from the right side of the screen (if using Left-To-Right layout direction) to open the Oki Setup Drawer.  
+
+![Oki Setup Drawer](https://github.com/DoctorBearPhD/Wiki-Resources/blob/master/resized-ss_curr-setup-w-tl-grad.png?raw=true)
 
 _Note: these drawers are only available from the main screen (Timeline)._  
 
@@ -22,6 +26,8 @@ Long-press an Oki Slot header to clear that Slot.
 
 Press the overflow icon (three vertical dots) in the top-right to open the menu. Current options are to clear one or all Slots.
 
+![Timeline](https://github.com/DoctorBearPhD/Wiki-Resources/blob/master/resized-ss_timeline_with_gradient.png?raw=true)  
+_The Timeline_
 
 ## Terminology
 
