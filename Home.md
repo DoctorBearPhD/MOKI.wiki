@@ -13,8 +13,9 @@ Swipe from the left side of the screen (if using Left-To-Right layout direction)
 
 The **Oki Setup Drawer** is where you can find the information about your current Oki Setup.  
 Swipe from the right side of the screen (if using Left-To-Right layout direction) to open the Oki Setup Drawer.  
+At the bottom of the drawer is the Frame Kill section. This tells you how many frames there are from the currently selected frame until the first frame of your opponent's wake-up. Each recovery type is included.
 
-![Oki Setup Drawer](https://github.com/DoctorBearPhD/Wiki-Resources/blob/master/resized-ss_curr-setup-w-tl-grad.png?raw=true)
+![Oki Setup Drawer](https://github.com/DoctorBearPhD/Wiki-Resources/blob/master/resized-ss_curr-setup-w-framekill.png?raw=true)
 
 _Note: these drawers are only available from the main screen (Timeline)._  
 
@@ -44,7 +45,7 @@ To use MOKI...
 2. Pick a Knockdown Move.
 3. Pick the slot you want to put an Oki Move into.
 4. Pick the frame (row) you want the Oki Move to start at.
-5. Pick an Oki Move! (See Oki Move Select Guide)
+5. Pick an Oki Move! (See [Oki Move Select Guide]([[Home/oki-move-select-guide]]))
 6. _Repeat 3 - 5 until finished._
 7. Save your Oki Setup!
 
