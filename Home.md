@@ -45,7 +45,7 @@ To use MOKI...
 2. Pick a Knockdown Move.
 3. Pick the slot you want to put an Oki Move into.
 4. Pick the frame (row) you want the Oki Move to start at.
-5. Pick an Oki Move! (See [Oki Move Select Guide]([[Home/oki-move-select-guide]]))
+5. Pick an Oki Move! (See [Oki Move Select Guide](#oki-move-select-guide))
 6. _Repeat 3 - 5 until finished._
 7. Save your Oki Setup!
 
