@@ -1,5 +1,14 @@
 # MOKI
 _The Mobile Oki Calculator_
+> ## Table of Contents
+>* [Navigation and UI](#navigation-and-ui)
+>* [Terminology](#terminology)
+>* [Usage](#usage)
+>* [Specifics](#specifics)
+>  * [KD Move Select Guide](#kd-move-select-guide)
+>  * [Oki Move Select Guide](#oki-move-select-guide)
+
+***
 
 ( 🚧 Under Construction! 🚧 )  
 Welcome to the MOKI wiki!
